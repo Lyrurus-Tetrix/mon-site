@@ -183,7 +183,7 @@ footer.foot{text-align:left;background:#fff;border-top:1px solid var(--line);pad
   .btn:active{transform:translateY(0);box-shadow:none}
 }
 :root{--deep-grad:linear-gradient(135deg,#050E24 0%,#0B2150 55%,#12306B 100%)}   /* darker navy, lightening slightly towards the bottom right */
-header{background:var(--deep-grad)}
+header{background:#14325C}
 .hero{background:var(--deep-grad)}
 .enable{background:var(--deep-grad)}
 .contact{background:var(--deep-grad)}
@@ -193,6 +193,8 @@ footer.foot::before{content:"";position:absolute;inset:0;z-index:-2;background:r
 @media (min-width:761px){footer.foot::before{inset:0 0 0 26%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 32%);mask-image:linear-gradient(90deg,transparent 0,#000 32%)}}
 footer.foot::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(135deg,rgba(5,14,36,.92) 0%,rgba(11,33,80,.82) 55%,rgba(18,48,107,.66) 100%)}
 .foot strong{color:#fff}
+.foot-brand{display:inline-flex;margin:0 0 14px;border-radius:3px;overflow:hidden}
+.foot-brand img{display:block;width:180px;height:auto}
 .foot p,.foot .cp{color:#D6E2FA}
 .foot .links a{color:#fff}
 .foot .links a,.foot strong,.foot p{text-shadow:0 1px 10px rgba(5,14,36,.6)}

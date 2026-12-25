@@ -91,8 +91,14 @@ function withSeo(html, page, locale, enabled) {
   const withoutOldDescription = withLanguage.replace(/\s*<meta\s+name="description"[^>]*>/i, '');
   const withTitle = withoutOldDescription.replace(/<title>[\s\S]*?<\/title>/i, `<title>${title}</title>`);
   const withSeoTags = withTitle.replace('</head>', `${seoTags}\n</head>`);
+  const localePrefix = locale === 'en' ? '' : `/${locale}`;
+  const withLocalizedNavigation = withSeoTags
+    .replaceAll('@@home@@', `${localePrefix}/`)
+    .replaceAll('@@readiness@@', `${localePrefix}/transformation-readiness.html`)
+    .replaceAll('@@rfp@@', `${localePrefix}/rfp-checklist.html`)
+    .replaceAll('@@contact@@', `${localePrefix}/contact.html`);
   const heading = escapeHtml(metadata.heading);
-  return withSeoTags
+  return withLocalizedNavigation
     .replace(/<h1([^>]*data-i="(?:t|title)"[^>]*)>[\s\S]*?<\/h1>/i, `<h1$1>${heading}</h1>`)
     .replaceAll('src="/config.js"', `src="/config.js?v=${assetVersion}"`)
     .replaceAll('src="/features.js"', `src="/features.js?v=${assetVersion}"`);

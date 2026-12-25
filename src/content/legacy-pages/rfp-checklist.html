@@ -3,8 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14325C">
+<meta name="application-name" content="Lagopus Consulting">
+<meta name="apple-mobile-web-app-title" content="Lagopus">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <title>SAP ERP RFP Readiness Checklist Generator | Arnaud Gavanier</title>
 <link rel="preload" href="/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
@@ -17,6 +24,7 @@ a{color:inherit}
 header{background:var(--navy);color:#fff}
 .bar{max-width:1040px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:24px}
 .brand{font-weight:800;text-decoration:none;margin-right:auto}
+.brand-home{display:inline-flex;align-items:center;margin-right:auto;color:#fff;text-decoration:none;font-weight:800}
 .lang{display:flex;align-items:center;gap:7px;flex:none}.lang a{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:34px;padding:0 11px;border:1px solid #ffffff65;border-radius:999px;background:#ffffff0a;color:#fff;font:inherit;font-size:.76rem;font-weight:800;letter-spacing:.06em;text-decoration:none;transition:background .18s,border-color .18s,color .18s}.lang a:hover{border-color:#fff;background:#ffffff22;color:#fff}.lang a[aria-current="page"]{border-color:#fff;background:#fff;color:var(--navy)}
 .top{background:linear-gradient(180deg,var(--navy),var(--navy2));color:#fff}
 .top .in{max-width:1040px;margin:auto;padding:60px 24px 52px}
@@ -73,14 +81,19 @@ td input[type=date]{font:inherit;padding:6px 8px;border:1px solid var(--line);bo
   .btn:not(:disabled):active,.home:active{transform:translateY(0);box-shadow:none}
 }
 :root{--deep-grad:linear-gradient(135deg,#050E24 0%,#0B2150 55%,#12306B 100%)}   /* darker navy, lightening slightly towards the bottom right */
-header{background:var(--deep-grad)}
+header{background:#14325C}
 .top{background:var(--deep-grad)}
-</style>
+.brand-home{margin-right:8px;white-space:nowrap}
+.site-nav{display:flex;align-items:center;justify-content:center;gap:0;flex-wrap:wrap;margin-right:auto}
+.site-nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:.95rem;font-weight:400;white-space:nowrap;opacity:.85}
+.site-nav a:hover,.site-nav a:focus-visible{opacity:1;text-decoration:none}
+.bar{gap:18px;flex-wrap:wrap}
+@media(max-width:760px){.site-nav{order:3;flex-basis:100%;justify-content:flex-start;gap:10px 18px}}</style>
 <script src="/config.js"></script>
 <script src="/features.js"></script>
 </head>
 <body>
-<header><div class="bar"><a class="home" href="/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span data-i="home">Home</span></a><div class="lang" role="group" aria-label="Language"><a href="/rfp-checklist.html" data-l="en">EN</a><a href="/fr/rfp-checklist.html" data-l="fr">FR</a><a href="/de/rfp-checklist.html" data-l="de">DE</a></div></div></header>
+<header><div class="bar"><a class="brand-home" href="/">Arnaud Gavanier</a><nav class="site-nav"><a href="@@home@@">Home</a><a href="@@readiness@@">Readiness</a><a href="@@rfp@@">RFP checklist</a><a href="@@contact@@">Contact</a></nav><div class="lang" role="group" aria-label="Language"><a href="/rfp-checklist.html" data-l="en">EN</a><a href="/fr/rfp-checklist.html" data-l="fr">FR</a><a href="/de/rfp-checklist.html" data-l="de">DE</a></div></div></header>
 <section class="top"><div class="in"><h1 data-i="title">SAP ERP RFP Readiness Checklist Generator</h1>
 <p data-i="intro">Select your parameters below to generate your tailored Request for Proposal (RFP) roadmap.</p></div></section>
 
